@@ -1,0 +1,72 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.ENV/
+
+# Environment variables
+.env*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+
+# Git
+.git
+.gitignore
+
+# Documentation
+README.md
+*.md
+
+# Tests
+tests/
+test_*.py
+*_test.py
+coverage/
+.coverage
+.pytest_cache/
+
+# Logs
+*.log
+logs/
+
+# Database files (local development)
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploads (will be handled by volumes)
+uploads/
+*.pdf
+
+# Docker
+.dockerignore
+Dockerfile*
+docker-compose*
+
+# Development tools
+.flake8
+.mypy_cache/
+.bandit
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
